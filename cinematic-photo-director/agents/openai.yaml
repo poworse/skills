@@ -1,0 +1,13 @@
+interface:
+  display_name: 摄影作品电影导演
+  short_description: 从照片里找故事，比较不同导演构思，设计分镜、光影、转场与声音，再剪成旅行电影
+  default_prompt: 用 $cinematic-photo-director 把我上传的照片剪成一部旅行电影，分镜、光影、字幕和配乐由你来定。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
