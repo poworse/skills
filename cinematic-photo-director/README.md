@@ -4,6 +4,8 @@
 
 [技能入口](SKILL.md) · [创意思路](references/creative.md) · [光影设计](references/lighting.md) · [分镜与转场](references/transitions.md) · [镜头与声音](references/direction.md) · [本地制作](references/production.md)
 
+**旅行大片可以适度炫技。** 先用前三秒抓住目光，再让景色站稳。开场可以穿门，高潮可以借光影和尺度变化给观众第二次惊喜。具体剪法见[旅行大片的节奏设计](references/direction.md#旅行大片的节奏设计)。
+
 ## 同一批照片，能讲几个故事？
 
 雪后的宫殿有两处容易错过的细节。琉璃瓦和一位游人的外套，颜色很接近。门洞很小，却正好能框住远处的屋顶。
